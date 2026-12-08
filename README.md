@@ -16,12 +16,6 @@ The archive contains all **315 files**, including the Python source for both vol
 
 The individual source folders are currently supplied **inside the ZIP**. Extract it before following chapter links or running Python. Downloading this repository using **Code → Download ZIP** adds an outer ZIP; extract that first, then extract the named companion ZIP inside it. Opening a Python file on GitHub does not run it.
 
-## தமிழில் தொடங்க
-
-மேலே உள்ள இணைப்பைப் பயன்படுத்தி முழுமையான Python துணைத்தொகுப்பைப் பதிவிறக்கவும். ZIP கோப்பை முழுவதுமாகப் பிரித்தெடுத்து, `START_HERE_TA.md` வழிகாட்டியை முதலில் படிக்கவும். பின்னர் `CHAPTER_INDEX_TA.md` மூலம் உங்கள் நூலின் அத்தியாயத்திற்கான எடுத்துக்காட்டைத் தேர்ந்தெடுக்கவும். கோப்புறை அமைப்பை மாற்றாமல் வைத்திருக்கவும்.
-
-## Contents and verification
-
 - Volume 1 source release: `1.2.0-author-review`
 - Volume 2 source release: `0.2.0-author-review`
 - Reader guides: edition `1.0.0`
